@@ -6,9 +6,6 @@ document.addEventListener("DOMContentLoaded", function () {
         l.getAttribute("href")?.startsWith("#")
     );
 
-    // ---------------------------------------------------------
-    // 1) Marcar un enlace como activo (y limpiar los demás)
-    // ---------------------------------------------------------
     function marcarActivo(enlace) {
         if (!enlace) return;
         links.forEach(function (item) {
@@ -19,18 +16,12 @@ document.addEventListener("DOMContentLoaded", function () {
         enlace.setAttribute("aria-current", "page");
     }
 
-    // ---------------------------------------------------------
-    // 2) Click en cualquier enlace del menú
-    // ---------------------------------------------------------
     links.forEach(function (enlace) {
         enlace.addEventListener("click", function () {
             marcarActivo(enlace);
         });
     });
 
-    // ---------------------------------------------------------
-    // 3) Detección inicial (data-page → hash → primero)
-    // ---------------------------------------------------------
     const currentPage = document.body.dataset.page;
     let inicialMarcado = false;
 
@@ -57,9 +48,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (!inicialMarcado) marcarActivo(links[0]);
 
-    // ---------------------------------------------------------
-    // 4) SCROLL-SPY — solo si hay enlaces con hash (#seccion)
-    // ---------------------------------------------------------
     if (!usaHash) return;
 
     const secciones = Array.from(links)
@@ -107,9 +95,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
     secciones.forEach(s => observer.observe(s.seccion));
 
-    // ---------------------------------------------------------
-    // 5) Refuerzo: al llegar al fondo, activar el último enlace
-    // ---------------------------------------------------------
     window.addEventListener("scroll", function () {
         const alFinal =
             window.innerHeight + window.scrollY >=
