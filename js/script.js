@@ -105,3 +105,14 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     }, { passive: true });
 });
+document.querySelectorAll('.service-card, .writing-card, .project').forEach(card => {
+  const link = card.querySelector('.project-link');
+  if (!link) return;
+  card.style.cursor = 'pointer';
+  card.addEventListener('click', (e) => {
+    // Si el clic ya fue sobre el enlace, no hacemos nada (evita doble)
+    if (e.target.closest('.project-link')) return;
+    if (link.target === '_blank') window.open(link.href, '_blank');
+    else window.location.href = link.href;
+  });
+});

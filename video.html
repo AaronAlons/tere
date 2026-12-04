@@ -1,23 +1,74 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="TCM | Escritura y Narrativas — Video">
+
   <title>Video | TCM · Escritura y Narrativas</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="css/style.css">
+
+  <!-- Estilos para el reproductor de YouTube -->
+  <style>
+    .video-frame {
+      position: relative;
+      width: 100%;
+      max-width: 1000px;
+      aspect-ratio: 16 / 9;
+      margin: 40px auto;
+      overflow: hidden;
+      border-radius: 16px;
+      background: #000;
+      box-shadow: 0 10px 35px rgba(0, 0, 0, 0.18);
+    }
+
+    .video-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .video-caption {
+      max-width: 850px;
+      margin: 20px auto 0;
+      text-align: center;
+      line-height: 1.8;
+    }
+
+    @media (max-width: 600px) {
+      .video-frame {
+        width: 100%;
+        margin: 25px auto;
+        border-radius: 10px;
+      }
+    }
+  </style>
 </head>
+
 <body data-page="video">
 
 <header>
   <div class="nav">
+
     <a class="brand" href="index.html" aria-label="Ir al inicio de TCM">
       <img src="Logo.jpeg" alt="Logotipo de TCM" class="brand-logo">
-      <span class="brand-name"><small>Escritura</small><small>y Narrativas</small></span>
+
+      <span class="brand-name">
+        <small>Escritura</small>
+        <small>y Narrativas</small>
+      </span>
     </a>
+
     <nav aria-label="Navegación principal">
       <a class="nav-link" data-page="inicio" href="index.html">Inicio</a>
       <a class="nav-link" data-page="sobre-mi" href="sobre-mi.html">Sobre mí</a>
@@ -27,75 +78,197 @@
       <a class="nav-link" data-page="video" href="video.html">Video</a>
       <a class="nav-link" data-page="contacto" href="contacto.html">Contacto</a>
     </nav>
+
   </div>
 </header>
 
 <main>
+
   <div class="fondo-tinta" aria-hidden="true">
-    <span></span><span></span><span></span>
+    <span></span>
+    <span></span>
+    <span></span>
   </div>
 
   <div class="site">
+
     <section class="page-section video-section" id="video">
+
       <div class="section-head">
-        <div><div class="eyebrow">Narrativas audiovisuales</div><h1>Un espacio para mirar y escuchar</h1></div>
-        <p class="section-note">El lenguaje audiovisual también forma parte de las maneras de contar historias, compartir ideas y acercarnos a la cultura.</p>
+
+        <div>
+          <div class="eyebrow">Narrativas audiovisuales</div>
+          <h1>Un espacio para mirar y escuchar</h1>
+        </div>
+
+        <p class="section-note">
+          El lenguaje audiovisual también forma parte de las maneras
+          de contar historias, compartir ideas y acercarnos a la cultura.
+        </p>
+
       </div>
+
+      <!-- Reproductor de YouTube corregido -->
       <div class="video-frame">
-        <!-- Sustituye VIDEO_ID por el identificador de tu video de YouTube. -->
-        <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Video de TCM Escritura y Narrativas" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <iframe
+          src="https://www.youtube.com/embed/YR_fZHXnP-Y"
+          title="Video de TCM Escritura y Narrativas"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+
       </div>
-      <p class="video-caption">Un contenido audiovisual relacionado con la escritura, la cultura o alguno de los proyectos que integran este portafolio.</p>
+
+      <p class="video-caption">
+        Un contenido audiovisual relacionado con la escritura,
+        la cultura o alguno de los proyectos que integran este portafolio.
+      </p>
+
     </section>
+
   </div>
 
+  <!-- Sección de contacto -->
   <section class="contact" id="contacto">
+
     <div class="site">
+
       <div class="eyebrow">TCM · Escritura y Narrativas</div>
+
       <h2>Sigamos en contacto.</h2>
-      <p>Este espacio continúa creciendo. Te invito a conocer mis proyectos y seguir mi trabajo.</p>
+
+      <p>
+        Este espacio continúa creciendo. Te invito a conocer mis
+        proyectos y seguir mi trabajo.
+      </p>
+
       <div class="contact-links">
-        <a href="mailto:tc.escrituraynarrativas@gmail.com" aria-label="Correo" title="Correo">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+
+        <a href="mailto:tc.escrituraynarrativas@gmail.com"
+           aria-label="Correo" title="Correo">
+
+          <svg viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="1.6"
+               stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="5" width="18" height="14" rx="2"/>
+            <path d="m3 7 9 6 9-6"/>
+          </svg>
+
           <span>Correo electrónico</span>
         </a>
-        <a href="https://www.instagram.com/tc.escrituraynarrativas?obrf=aGNmbGFueHA2bThx" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+
+        <a href="https://www.instagram.com/tc.escrituraynarrativas?obrf=aGNmbGFueHA2bThx"
+           target="_blank" rel="noopener"
+           aria-label="Instagram" title="Instagram">
+
+          <svg viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="1.6"
+               stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="1"
+                    fill="currentColor" stroke="none"/>
+          </svg>
+
           <span>Instagram</span>
         </a>
-        <a href="https://www.facebook.com/share/1CXca2A3w5/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V5h-3c-2.2 0-4 1.8-4 4v2H7v3h3v7h3v-7h3l1-3h-4V9c0-.6.4-1 1-1z"/></svg>
+
+        <a href="https://www.facebook.com/share/1CXca2A3w5/"
+           target="_blank" rel="noopener"
+           aria-label="Facebook" title="Facebook">
+
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M14 8h3V5h-3c-2.2 0-4 1.8-4 4v2H7v3h3v7h3v-7h3l1-3h-4V9c0-.6.4-1 1-1z"/>
+          </svg>
+
           <span>Facebook</span>
         </a>
-        <a href="https://www.linkedin.com/in/tcm-escritura-y-narrativas-05722b448" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.4c0-1.3-.02-3-1.83-3-1.83 0-2.1 1.43-2.1 2.9V21H9z"/></svg>
+
+        <a href="https://www.linkedin.com/in/tcm-escritura-y-narrativas-05722b448"
+           target="_blank" rel="noopener"
+           aria-label="LinkedIn" title="LinkedIn">
+
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.4c0-1.3-.02-3-1.83-3-1.83 0-2.1 1.43-2.1 2.9V21H9z"/>
+          </svg>
+
           <span>LinkedIn</span>
         </a>
+
       </div>
     </div>
+
   </section>
+
 </main>
 
+<!-- Pie de página -->
 <footer>
+
   <div class="footer-content">
-    <p class="footer-copy">TCM · Escritura y Narrativas · Portafolio en construcción</p>
+
+    <p class="footer-copy">
+      TCM · Escritura y Narrativas · Portafolio en construcción
+    </p>
+
     <div class="social-links" aria-label="Redes sociales">
-      <a href="https://www.instagram.com/tc.escrituraynarrativas?obrf=aGNmbGFueHA2bThx" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+
+      <a href="https://www.instagram.com/tc.escrituraynarrativas?obrf=aGNmbGFueHA2bThx"
+         target="_blank" rel="noopener"
+         aria-label="Instagram" title="Instagram">
+
+        <svg viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="1.6"
+             stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="18" height="18" rx="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.5" cy="6.5" r="1"
+                  fill="currentColor" stroke="none"/>
+        </svg>
+
       </a>
-      <a href="https://www.facebook.com/share/1CXca2A3w5/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V5h-3c-2.2 0-4 1.8-4 4v2H7v3h3v7h3v-7h3l1-3h-4V9c0-.6.4-1 1-1z"/></svg>
+
+      <a href="https://www.facebook.com/share/1CXca2A3w5/"
+         target="_blank" rel="noopener"
+         aria-label="Facebook" title="Facebook">
+
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M14 8h3V5h-3c-2.2 0-4 1.8-4 4v2H7v3h3v7h3v-7h3l1-3h-4V9c0-.6.4-1 1-1z"/>
+        </svg>
+
       </a>
-      <a href="https://www.linkedin.com/in/tcm-escritura-y-narrativas-05722b448" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.4c0-1.3-.02-3-1.83-3-1.83 0-2.1 1.43-2.1 2.9V21H9z"/></svg>
+
+      <a href="https://www.linkedin.com/in/tcm-escritura-y-narrativas-05722b448"
+         target="_blank" rel="noopener"
+         aria-label="LinkedIn" title="LinkedIn">
+
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.4c0-1.3-.02-3-1.83-3-1.83 0-2.1 1.43-2.1 2.9V21H9z"/>
+        </svg>
+
       </a>
-      <a href="mailto:tc.escrituraynarrativas@gmail.com" aria-label="Correo" title="Correo">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+
+      <a href="mailto:tc.escrituraynarrativas@gmail.com"
+         aria-label="Correo" title="Correo">
+
+        <svg viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="1.6"
+             stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="5" width="18" height="14" rx="2"/>
+          <path d="m3 7 9 6 9-6"/>
+        </svg>
+
       </a>
+
     </div>
   </div>
+
 </footer>
 
 <script src="js/script.js"></script>
+
 </body>
 </html>
